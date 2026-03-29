@@ -62,7 +62,7 @@ LLMOps is a FastAPI-based project that integrates large language model (LLM) cap
 ---
 
 ## File Structure
-
+```
 llmops-project/
 ├─ app/
 │  ├─ llm.py – Handles Groq API calls
@@ -72,7 +72,7 @@ llmops-project/
 ├─ main.py – FastAPI server
 ├─ requirements.txt – Python dependencies
 └─ .env – Environment variables
-
+```
 ---
 
 ## How it Works
